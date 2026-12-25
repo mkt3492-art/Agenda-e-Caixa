@@ -1,0 +1,14 @@
+{
+  "appId": "br.com.rosaflordepapel.app",
+  "appName": "Rosa Flor de Papel",
+  "webDir": "dist",
+  "backgroundColor": "#FEECE0",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#FEECE0"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#FEECE0"
+  }
+}

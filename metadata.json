@@ -1,0 +1,6 @@
+{
+  "name": "Rosa Flor de Papel",
+  "description": "Agenda de encomendas, controle de caixa, calculadora de preços 2027, potinhos, planilha automática e relatórios para topos de bolo personalizados — funciona offline e no celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
